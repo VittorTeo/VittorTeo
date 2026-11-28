@@ -12,14 +12,31 @@
 
 ## 👋 Sobre mim
 
-Sou **estudante de Análise e Desenvolvimento de Sistemas** na UniEvangélica, com foco em **desenvolvimento backend, bancos de dados e desenvolvimento web**. Busco minha primeira oportunidade na área de **TI**, em uma **posição de entrada ou nível júnior**, para aplicar meus conhecimentos em projetos reais e evoluir junto a uma equipe.
+Desenvolvedor **backend** em início de carreira, com foco em **APIs e bancos de dados relacionais**. Construo sistemas para problemas reais e meço o resultado com números, não com suposições.
 
-- 🎯 **Objetivo:** posição de entrada/júnior em TI
-- 💻 **Áreas de interesse:** backend, bancos de dados e desenvolvimento web
-- 🌱 **Estudos:** MySQL, computação em nuvem e Inteligência Artificial Generativa
-- 🤝 **Como trabalho:** código limpo, aprendizado constante e colaboração
+No meu projeto mais recente, uma API de pedidos e estoque em **Node.js + PostgreSQL**, resolvi um problema clássico de concorrência: dois pedidos disputando o último item do estoque. Com lock de linha (`SELECT ... FOR UPDATE`), **200 pedidos simultâneos para 100 unidades** passaram a gerar exatamente 100 vendas, sem saldo negativo. Também medi que a **paginação por cursor** responde em ~1 ms, contra ~28 ms do OFFSET, numa base de 200 mil pedidos.
+
+Antes disso, entreguei para uma **empresa real de Anápolis-GO** um sistema de gestão de pedidos que substituiu o controle em papel, com login de funcionários e banco em nuvem via Firebase.
+
+- 🎯 **Busco:** estágio ou vaga júnior em **desenvolvimento backend, banco de dados ou TI**
+- 🌱 **Estudando agora:** PostgreSQL (índices, `EXPLAIN ANALYZE`, transações e concorrência), APIs REST com Node.js e Express, Docker e Firebase
+- ✅ **Já domino a base:** MySQL, HTML, CSS, JavaScript, Git e GitHub
+- 🤝 **Como trabalho:** decisões documentadas, código revisável e segurança desde o início (validação de dados, proteção contra XSS, regras de acesso)
 
 📫 Aberto a oportunidades e conexões profissionais: fale comigo pelo [LinkedIn](https://www.linkedin.com/in/vittor-teodoro-a0671237b/).
+
+<img src="./divider.svg" width="100%" alt="" />
+
+## 🚀 Projetos em Destaque
+
+<div align="center">
+
+| 📦 Projeto | 🔍 O que entrega | 🧰 Stack |
+|:---|:---|:---:|
+| **[orderflow-db-lab](https://github.com/VittorTeo/orderflow-db-lab)**<br/>[🌐 Ver demo](https://orderflow-db-lab-e6b1e.web.app) | API de pedidos e estoque com baixa transacional e laboratório que mede índices, paginação e concorrência no banco real | Node.js · Express · PostgreSQL · Docker · Firebase Hosting |
+| **[sistema-gestao-pedidos-chaymdf](https://github.com/VittorTeo/sistema-gestao-pedidos-chaymdf)** | Painel Kanban que digitalizou o fluxo de pedidos de uma empresa de MDF, com autenticação e regras de segurança no Firestore | JavaScript · Firebase Auth · Firestore · Hosting |
+
+</div>
 
 <img src="./divider.svg" width="100%" alt="" />
 
@@ -47,10 +64,17 @@ Sou **estudante de Análise e Desenvolvimento de Sistemas** na UniEvangélica, c
 ![CSS3](https://img.shields.io/badge/CSS3-2A1F4D?style=for-the-badge&logo=css&logoColor=67E8F9)
 ![JavaScript](https://img.shields.io/badge/JavaScript-2A1F4D?style=for-the-badge&logo=javascript&logoColor=C4B5FD)
 
+**Backend**
+
+![Node.js](https://img.shields.io/badge/Node.js-2A1F4D?style=for-the-badge&logo=nodedotjs&logoColor=67E8F9)
+![Express](https://img.shields.io/badge/Express-2A1F4D?style=for-the-badge&logo=express&logoColor=F9A8D4)
+
 **Bancos de Dados e Cloud**
 
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2A1F4D?style=for-the-badge&logo=postgresql&logoColor=A5B4FC)
 ![MySQL](https://img.shields.io/badge/MySQL-2A1F4D?style=for-the-badge&logo=mysql&logoColor=67E8F9)
 ![Firebase / Firestore](https://img.shields.io/badge/Firebase%20%2F%20Firestore-2A1F4D?style=for-the-badge&logo=firebase&logoColor=F9A8D4)
+![Docker](https://img.shields.io/badge/Docker-2A1F4D?style=for-the-badge&logo=docker&logoColor=67E8F9)
 ![Cloud Computing](https://img.shields.io/badge/Cloud%20Computing-2A1F4D?style=for-the-badge&logo=icloud&logoColor=A5B4FC)
 
 **Versionamento e Ferramentas**
@@ -87,7 +111,13 @@ Sou **estudante de Análise e Desenvolvimento de Sistemas** na UniEvangélica, c
 
 <img src="https://streak-stats.demolab.com?user=VittorTeo&locale=pt_BR&hide_border=true&background=1E1638&stroke=A5B4FC&ring=C4B5FD&fire=F9A8D4&currStreakLabel=67E8F9&sideLabels=F5F3FF&currStreakNum=F5F3FF&sideNums=F5F3FF&dates=C9C2E0" alt="Sequência de contribuições" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=VittorTeo&bg_color=1E1638&color=F5F3FF&line=C4B5FD&point=67E8F9&area=true&area_color=F9A8D4&hide_border=true&custom_title=Gr%C3%A1fico%20de%20Contribui%C3%A7%C3%B5es" alt="Gráfico de contribuições" width="100%" />
+**Gráfico de Contribuições**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VittorTeo/VittorTeo/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VittorTeo/VittorTeo/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/VittorTeo/VittorTeo/output/github-contribution-grid-snake.svg" alt="Gráfico de contribuições no GitHub" width="100%" />
+</picture>
 
 </div>
 
